@@ -1,0 +1,982 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body {
+  height: 7250px;
+}
+.header {
+  background-color: rgba(10, 37, 64, 0.7);
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  top: 0;
+  position: fixed;
+  z-index: 200;
+}
+.header li {
+  text-transform: capitalize;
+  float: left;
+  color: #fff;
+  margin-left: 25px;
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  list-style: none;
+  margin-top: 12px;
+}
+.i1 {
+  display: inline;
+  font-size: 25px;
+  position: absolute;
+  color: #fff;
+  padding-left: 25px;
+  margin-top: -3px;
+}
+
+
+.input-header {
+  width: 250px;
+  height: 33px;
+  border-radius: 30px;
+  margin-left: 70px;
+  overflow: auto;
+  position: absolute;
+  margin-top: 9px;
+  border: 2px solid black;
+}
+.li1 {
+  padding-left: 880px;
+}
+.i2 {
+  position: absolute;
+  font-size: 18px;
+  color: black;
+  float: left;
+  margin-left: 80px;
+  margin-top: 3px;
+}
+.home {
+  background-image: url(../image/360_F_862619264_LHYDILvXNsMXbU2IG0R4PvUhfK5CCKdc.jpg);
+  width: 100%;
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.home-contant {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  word-spacing: 6px;
+  font-family: sans-serif;
+}
+.home-contant h1 {
+  font-size: 53px;
+  text-transform: uppercase;
+  line-height: 90px;
+}
+.home-contant button {
+  padding: 13px 10px;
+  border-radius: 10px;
+  text-transform: capitalize;
+  font-size: 18px;
+}
+.home-contant-button2 {
+  background-color: dodgerblue;
+  margin-top: -25px;
+}
+.big-div {
+  width: 80%;
+  height: 700px;
+  margin: auto;
+}
+.web-tittle {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bolder;
+  text-transform: capitalize;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.line-div {
+  width: 75px;
+  height: 4px;
+  background-color:#008080;
+  margin: auto;
+  margin-top: 15px;
+}
+.div {
+  width: 24%;
+  height: 220px;
+  border: solid 2px rgb(10, 37, 64);
+  float: left;
+  margin-left: 80px;
+  border-radius: 10px;
+  text-align: center;
+  line-height: 35px;
+  position: relative;
+  margin-top: 100px;
+}
+a {
+  text-decoration: none;
+  width: 100px;
+  height: 30px;
+  margin-top: auto;
+  margin-top: 300px;
+  line-height: 30px;
+  font-weight: 900;
+  color: #008080;
+}
+i {
+  color: #008080;
+  font-size: 30px;
+  padding-top: 15px;
+}
+p {
+  padding-top: 10px;
+}
+h2 {
+  line-height: 30px;
+}
+.div-small::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 0%;
+  left: 0px;
+  top: 0px;
+  background-color: black;
+  opacity: 0;
+}
+.div-small:hover::after {
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 1s;
+}
+/* ========================feature page=========================== */
+.feature-div {
+  width: 100%;
+  height: 700px;
+  background-color: rgb(10, 37, 64);
+}
+.tittle-feature {
+  padding-top: 30px;
+  text-align: center;
+  font-size: 30px;
+  text-transform: capitalize;
+  color: #fff;
+}
+.line-feature {
+  width: 80px;
+  height: 4px;
+  background-color:#008080;
+  margin: auto;
+  margin-top: 15px;
+}
+
+.pic-div h2 {
+  text-align: center;
+  color: #fff;
+  margin-top: 20px;
+  visibility: hidden;
+  text-transform: uppercase;
+}
+.pic-div  .finsh-p {
+  text-align: center;
+  color: #fff;
+  margin-top: 50px;
+  visibility: hidden;
+}
+.pic-div .pic-i{
+  margin-left: 120px;
+  margin-top: 60px;
+}
+.pic-div i{
+  color: #fff;
+  visibility: hidden;
+  
+}
+.pic-div:hover h2{
+  visibility: visible;
+}
+.pic-div:hover p{
+  visibility: visible;
+}
+.pic-div:hover i{
+  visibility: visible;
+}
+.div11:hover{
+  opacity: 0.5;
+  background-color: black;
+}
+.div22:hover{
+  opacity: 0.5;
+  background-color: black;
+}
+.div33:hover{
+  opacity: 0.5;
+  background-color: black;
+}
+.pic2-div:hover h2{
+  visibility: visible;
+}
+.pic2-div .pic-i{
+  margin-left: 120px;
+  margin-top: 60px;
+}
+
+/*  */
+
+.pic2-div h2 {
+  text-align: center;
+  color: #fff;
+  margin-top: 20px;
+  visibility: hidden;
+  text-transform: uppercase;
+}
+.pic2-div  .finsh-p {
+  text-align: center;
+  color: #fff;
+  margin-top: 50px;
+  visibility: hidden;
+}
+.pi2c-div .pic-i{
+  margin-left: 120px;
+  margin-top: 60px;
+}
+.pic2-div i{
+  color: #fff;
+  visibility: hidden;
+}
+.pi2c-div:hover h2{
+  visibility: visible;
+}
+.pic2-div:hover p{
+  visibility: visible;
+}
+.pic2-div:hover i{
+  visibility: visible;
+}
+.div111:hover{
+  opacity: 0.5;
+  background-color: black;
+}
+.div222:hover{
+  opacity: 0.5;
+  background-color: black;
+}
+.div333:hover{
+  opacity: 0.5;
+  background-color: black;
+}
+
+
+.div11 {
+  background-image: url(../image/img6.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 300px;
+  height: 250px;
+  float: left;
+  margin-left: 250px;
+  margin: 20px 20px;
+  margin-left: 250px;
+}
+.div22 {
+  background-image: url(../image/img7.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 300px;
+  height: 250px;
+  float: left;
+  margin: 20px 20px;
+}
+
+.div33 {
+  background-image: url(../image/img2.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 300px;
+  height: 250px;
+  float: left;
+  margin: 20px 20px;
+}
+
+.div111 {
+  background-image: url(../image/img3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 300px;
+  height: 250px;
+  float: left;
+  margin-left: 250px;
+  margin: 20px 20px;
+  margin-left: 250px;
+}
+
+.div222 {
+  background-image: url(../image/img4.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 300px;
+  height: 250px;
+  float: left;
+  margin: 20px 20px;
+}
+
+.div333 {
+  background-image: url(../image/img5.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 300px;
+  height: 250px;
+  float: left;
+  margin: 20px 20px;
+}
+
+.pic-div {
+  display: inline-block;
+}
+.div-offer {
+  font-size: 45px;
+  text-align: center;
+  font-weight: 900;
+  margin-top: 40px;
+  text-transform: capitalize;
+}
+.offer-tittle {
+  text-transform: capitalize;
+  text-align: center;
+  padding-top: 80px;
+  font-size: 40px;
+}
+/* .offer-div {
+  width: 80px;
+  height: 4px;
+  background-color: #008080;
+  margin: auto;
+  margin-top: 10px;
+} */
+.offer-container {
+  width: 100%;
+  height: 800px;
+}
+
+.offer-div1 {
+  width: 20%;
+  height: 220px;
+  border: 2px solid rgb(10, 37, 64);
+  border-radius: 15px;
+  float: left;
+  margin: 40px 40px;
+  margin-left: 200px;
+}
+.offer-div2 {
+  width: 20%;
+  height: 220px;
+  border: 2px solid rgb(10, 37, 64);
+  border-radius: 15px;
+  float: left;
+  margin: 40px 40px;
+}
+.offer-div3 {
+  width: 20%;
+  height: 220px;
+  border: 2px solid rgb(10, 37, 64);
+  border-radius: 15px;
+  float: left;
+  margin: 40px 40px;
+}
+
+.offer-div4 {
+  width: 20%;
+  height: 220px;
+  border: 2px solid rgb(10, 37, 64);
+  border-radius: 15px;
+  float: left;
+  margin: 40px 40px;
+  margin-left: 200px;
+}
+.offer-div5 {
+  width: 20%;
+  height: 220px;
+  border: 2px solid rgb(10, 37, 64);
+  border-radius: 15px;
+  float: left;
+  margin: 40px 40px;
+}
+.offer-div6 {
+  width: 20%;
+  height: 220px;
+  border: 2px solid rgb(10, 37, 64);
+  border-radius: 15px;
+  float: left;
+  margin: 40px 40px;
+}
+.offer h3 {
+  font-size: 25px;
+  padding-top: 20px;
+  padding-left: 25px;
+  margin-left: 25px;
+}
+.offer-i {
+  float: left;
+  padding-top: 30px;
+  padding-left: 5px;
+  color: #008080;
+}
+.offer p {
+  padding-left: 40px;
+}
+.offer::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 0%;
+  top: 0;
+  left: 0;
+  background-color: black;
+  opacity: 0;
+}
+.offer:hover::after {
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 1s;
+}
+.offer {
+  position: relative;
+  
+}
+.offer:hover {
+  font-weight: bold;
+  color: #008080;
+}
+/* ========================= choose page ================================== */
+.choose-tittle {
+  font-size: 35px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-transform: capitalize;
+}
+.choose {
+  width: 80%;
+  height: 700px;
+  margin-left: 200px;
+  position: absolute;
+  position: relative;
+}
+.choose-div {
+  width: 75px;
+  height: 4px;
+  background-color: #008080;
+  margin-top: 15px;
+}
+.choose-p-contant {
+  margin-top: 40px;
+  width: 600px;
+  color: cadetblue;
+}
+.choose-pic {
+  width: 30%;
+  height: 400px;
+  background-image: url(../image/img1.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: absolute;
+  margin-left: 800px;
+  margin-top: -300px;
+}
+.choose-ul {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 50px;
+  margin-top: 30px;
+  list-style: none;
+  color: cadetblue;
+}
+.choose-i {
+  position: absolute;
+  margin-left: -30px;
+  font-size: 20px;
+  color: rgb(54, 54, 215);
+}
+.choosed {
+  background-color: darkgray;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  float: left;
+  margin-left: 20px;
+  margin-top: 120px;
+}
+.choose-div1 {
+  margin-left: 950px;
+  background-color: #008080;
+}
+/* ===================== section-img ============================ */
+
+.section-img {
+  width: 100%;
+  height: 400px;
+  background-image: url(../image/img13.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+.image {
+  color: #fff;
+  float: left;
+  margin-left: 200px;
+  margin-top: 100px;
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.img-div1 {
+  margin-left: 300px;
+}
+.imgi {
+  padding-bottom: 20px;
+  font-size: 45px;
+}
+/* ===================== pricing table ========================= */
+.pricing-table-sec h2 {
+  margin-top: 100px;
+  font-size: 40px;
+  text-align: center;
+}
+
+.div-tittle-pricing {
+  width: 75px;
+  height: 4px;
+  background-color: #008080;
+  margin: auto;
+  margin-top: 15px;
+}
+.pricing {
+  width: 300px;
+  height: 400px;
+  border: 2px solid rgb(10, 37, 64);
+  float: left;
+  margin-left: 80px;
+  position: relative;
+}
+.pricing-container {
+  width: 80%;
+  margin: auto;
+  margin-top: 40px;
+  overflow: auto;
+}
+.div-sec {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #008080;
+  text-align: center;
+  margin: 20px 95px;
+  font-weight: 900;
+  font-size: 25px;
+  font-family: "Times New Roman", Times, serif;
+}
+.p-pricing-sec {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 20px;
+  font-weight: 900;
+}
+.h {
+  padding-top: 10px;
+}
+.pricing-ul-sec {
+  list-style-type: none;
+  text-align: center;
+  line-height: 50px;
+  font-weight: 900;
+  font-size: 18px;
+}
+.btn-pricing-sec {
+  width: 100px;
+  height: 30px;
+  border-radius: 40px;
+  margin: 20px 95px;
+  border: 2px solid #008080;
+  position: absolute;
+  z-index: 100;
+}
+.pricing::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 0%;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  background-color: black;
+}
+.pricing:hover::after {
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  transition: 0.5s;
+  background-color: #008080;
+}
+.pricing:hover p {
+  font-weight: 900;
+  color: #008080;
+}
+.pricing:hover .div-sec {
+  border: 3px solid #008080;
+}
+.pic-sec {
+  position: relative;
+  margin-top: 200px;
+  width: 100%;
+  height: 400px;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url(../image/desktop-wallpaper-sauvage-parfum-christian-dior-the-house-that-he-built-fragrance-reviews-man-perfume.jpg);
+}
+.my-pic img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.my-pic {
+  width: 400px;
+  height: 300px;
+  margin-left: 200px;
+  padding-top: 100px;
+}
+.my-content {
+  position: absolute;
+  margin-left: 330px;
+  margin-top: -190px;
+}
+.my-content h2 {
+  color: #fff;
+  font-size: 30px;
+  line-height: 60px;
+}
+.my-content span {
+  color: #008080;
+  font-size: 20px;
+}
+.my-pic p {
+  font-weight: 900;
+  font-size: 16px;
+  text-transform: capitalize;
+}
+/* //////////// */
+.other-pic img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.otherdiv {
+  margin-top: -190px;
+  margin-left: 900px;
+}
+.other-content {
+  position: absolute;
+  margin-top: -140px;
+  margin-left: 150px;
+}
+.other-pic {
+  width: 400px;
+  height: 300;
+}
+.otherdiv h2 {
+  font-size: 30px;
+  color: #fff;
+}
+.other-pic p {
+  text-transform: capitalize;
+  font-weight: 900;
+  font-size: 16px;
+}
+.other-content h2 {
+  line-height: 60px;
+}
+.other-content span {
+  color: #008080;
+  font-size: 20px;
+}
+/* =========================== team page ====================== */
+
+
+.team-sec h2{
+  font-size: 40px;
+  text-align: center;
+  margin-top: 150px;
+  text-transform: capitalize;
+}
+
+.team-sec div{
+  width: 75px;
+  height: 4px;
+  background-color: #008080;
+  margin: auto;
+  margin-top: 15px;
+}
+
+.team-container{
+  width: 80%;
+  margin: auto;
+  
+}
+
+.team-item{
+  background-color: gray;
+  float: left;
+  width: 30%;
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.team-item2{
+  margin: 0% 5%;
+}
+.team-img{
+  width: 90%;
+  margin: auto;
+    position: relative;
+
+}
+
+.team-img img{
+  width: 100%;
+}
+
+.team-icon{
+  position:absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-color:rgba(0, 0, 0, 0.7);
+  visibility: hidden;
+}
+
+.team-item:hover .team-icon{
+   visibility: visible; 
+}
+
+.team-icon a {
+  height: 40px;
+  width: 40px ;
+}
+.team-icon a i{
+  display: block;
+  color: #fff;
+  background-color: #008080;
+  margin-left: auto;
+  line-height: 40px;
+}
+
+.team-info h2{
+  text-transform: capitalize;
+  margin: 15px 0px;
+  color: rgb(0, 0, 0);
+}
+
+.team-info p{
+  text-transform: uppercase;
+  color: rgb(32, 32, 32);
+}
+
+.team-item:hover .team-info-tittle{
+  color: #fff;
+}
+
+.team-item:hover .team-info-p{
+  color:#008080;
+  font-weight: 900;
+}
+
+.team-container{
+  margin-top: 70px;
+}
+
+.team-item::after{
+  content:"";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0%;
+  opacity: 0;
+  background-color: black;
+}
+
+.team-item:hover::after{
+    opacity: 0.3;
+    transition: 1s;
+    height: 100%;
+    width: 100%;
+}
+
+.team-item{
+  position: relative;
+}
+
+.team-parent{
+  overflow: auto;
+}
+/* ============================== recent page ================================= */
+
+.recent-sec-tittle{
+  font-size: 40px;
+  font-weight: 900;
+  text-align: center;
+  margin-top: 100px;
+  text-transform: capitalize;
+}
+
+.recent-sec-div{
+  width: 75px;
+  height: 4px;
+  background-color:#008080;
+  margin: auto;
+  margin-top:20px ;
+}
+
+.recent-container{
+  width: 80%;
+  margin: auto;
+  overflow: auto;
+ 
+}
+
+.recent-div1{
+  width: 30%;
+  height: 500px;
+  border: 1px solid #0a2540;
+  /* overflow: auto; */
+  text-align: center;
+  border-radius: 15px;
+  float: left;
+  margin-left: 3%;
+  margin-top: 50px;
+  position: relative;
+
+}
+.recent-divs{
+  position: relative;
+}
+
+.recent-div1 img{
+  width: 80%;
+  height: 50%;
+  margin:10% ;
+
+}
+
+.recent-ul li{
+  list-style: none;
+  float: left;
+  text-align: center;
+  font-size: 15PX;
+  margin-top: -30px;
+  margin-left: 40px;
+}
+.recent-ul i{
+  font-size: 15px;
+}
+.recent-i1{
+  margin-left: 30px;
+}
+
+.recent-div1 p{
+  margin-bottom: -150px;
+
+}
+
+.recent-div1 h2{
+  line-height: 50px;
+}
+
+
+.recent-div1::after{
+  content:"";
+  position: absolute;
+  width: 100%;
+  height: 0%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  background-color: black;
+}
+
+.recent-div1:hover::after{
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 1s;
+}
+.recent-div1:hover .recent-h2{
+  color: #008080;
+}
+
+.recent-div1:hover .recent-p{
+  color:#0a2540;
+}
+
+.recent-div1 span{
+  margin-top: 160px;
+  margin-left: -20px;
+  border: #fff;
+  cursor: pointer;
+  position: absolute;
+  z-index: 100;
+}
+.last-recent-h2{
+  margin-right: 30px;
+}
+
+
+/* ======================= last sec page ========================== */
+
+.last-sec{
+  width: 100%;
+  height: 350px;
+  background-color: #008080;
+  margin-top: 90px;
+}
+
+.last-sec img{
+  margin-left: 600px;
+  margin-top: 20px;
+}
+
+.end{
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  margin-left: 10px;
+  margin-top: 20px;
+  list-style: none;
+  padding-bottom: 11px;
+  padding-left: 8px;
+  display: inline-block;
+}
+
+.end i{
+    font-size: 30px;
+
+}
+
+
+.last-li1{
+  margin-left: 550px;
+}
+
+.last-sec p{
+  text-align: center;
+  text-transform: uppercase;
+  font-family:Arial, Helvetica, sans-serif;
+}
